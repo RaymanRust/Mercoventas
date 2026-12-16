@@ -312,7 +312,7 @@ const PRODUCTS = [
   /*CO-031*/{ id: 688, name: 'Compresor R134 110v 1/5 hp LG', desc: '', categories: ['compresor'], images: ['img/productos/co031.jpg'], priceBase: 120, price1: 106.67, price2: 100, price3: 90 },
   /*CO-033*/{ id: 269, name: 'Compresor R134 110v 1/5-1/6 hp Cowplandt', desc: '', categories: ['compresor'], images: ['img/productos/co033.jpg'], priceBase: 110, price1: 98.75, price2: 93.13, price3: 84.69 },
   /*CO-034*/{ id: 689, name: 'Compresor R134 110v 1/6 hp Cowplandt', desc: '', categories: ['compresor'], images: ['img/productos/co034.jpg'], priceBase: 110, price1: 97.85, price2: 91.77, price3: 82.65 },
-  /*CO-035*/{ id: 690, name: 'Compresor R134 110v 1/6 hp LG', desc: '', categories: ['compresor'], images: ['img/productos/co035.jpg'], priceBase: 115, price1: 102, price2: 95.50, price3: 85.75 },
+  /*CO-035*/{ id: 690, name: 'Compresor R134 110v 1/6 hp LG', desc: '', categories: ['compresor'], images: ['img/productos/co034.jpg'], priceBase: 115, price1: 102, price2: 95.50, price3: 85.75 },
   /*CO-043*/{ id: 270, name: 'Compresor R134 220v 1/3 hp Tecumseh Refrigeración', desc: '', categories: ['compresor'], images: ['img/productos/co043.jpg'], priceBase: 170, price1: 158, price2: 152, price3: 143 },
   { id: 271, name: 'Compresor R134 220v 1/4 hp SECOP (Danfoss)', desc: '', categories: ['compresor'], images: ['img/productos/co0441.jpg'], priceBase: 160, price1: 144, price2: 136, price3: 124 },
   { id: 272, name: 'Compresor R600 110V 1/4 Cowplandt', desc: '', categories: ['compresor'], images: ['img/productos/co0295.jpg'], priceBase: 130, price1: 116.09, price2: 109.14, price3: 98.7 },
